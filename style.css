@@ -1,0 +1,357 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+header {
+  background-color: #4b0e25;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero {
+  background-color: #7b1e3b;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+section {
+  padding: 60px 0;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #7b1e3b;
+}
+
+.productos .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.producto {
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #fafafa;
+  transition: transform 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.03);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #7b1e3b;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.boton:hover {
+  background-color: #5c142e;
+}
+
+.nosotros p {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  color: #444;
+}
+
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.contacto input,
+.contacto textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contacto button {
+  padding: 12px;
+  background-color: #7b1e3b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contacto button:hover {
+  background-color: #5c142e;
+}
+
+footer {
+  background-color: #4b0e25;
+  color: #eee;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.cart-icon {
+  cursor: pointer;
+  font-size: 18px;
+  background-color: #fff;
+  color: #7b1e3b;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.carrito {
+  position: fixed;
+  right: 20px;
+  top: 80px;
+  background: #fff;
+  color: #000;
+  border: 2px solid #7b1e3b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  max-height: 400px;
+  overflow-y: auto;
+  z-index: 999;
+}
+
+.carrito h3 {
+  margin-bottom: 10px;
+  color: #7b1e3b;
+}
+
+.carrito ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.carrito li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.oculto {
+  display: none;
+}
+.ubicacion {
+  background-color: #f7f7f7;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.ubicacion h2 {
+  color: #7b1e3b;
+  margin-bottom: 20px;
+}
+
+.mapa-container {
+  margin-bottom: 20px;
+  border: 2px solid #7b1e3b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.direccion {
+  font-size: 16px;
+  color: #333;
+  margin: 10px 0 20px 0;
+}
+
+.boton-insta {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #7b1e3b;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.boton-insta:hover {
+  background-color: #5c142e;
+}
+.logo-contenedor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+
+.logo-texto {
+  font-size: 28px;
+  color: white;
+  font-weight: bold;
+}
+.presentacion {
+  background-image: url('blob:https://imgur.com/8fb7525d-fb2e-4a93-9100-fea8feddc736');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.presentacion .overlay {
+  background-color: rgba(0, 0, 0, 0.5); /* oscurece para que el texto se lea bien */
+  padding: 40px;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  border-radius: 10px;
+}
+
+.presentacion h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.presentacion p {
+  font-size: 18px;
+  color: #f0f0f0;
+}
+
+.presentacion {
+  background-image: url('https://i.imgur.com/zRndRHc.jpeg'); /* Reemplazá por tu imagen */
+  background-size: cover;
+  background-position: center;
+  height: 450px;
+  position: relative;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.presentacion .capa {
+  background-color: rgba(0, 0, 0, 0.5); /* oscurece la imagen para mayor legibilidad */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.presentacion .contenido {
+  text-align: center;
+  max-width: 800px;
+}
+
+.presentacion h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.presentacion p {
+  font-size: 18px;
+  color: #eee;
+}
+.btn-whatsapp {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #25D366;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebc57;
+}
+.btn-whatsapp {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #25D366;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+}
